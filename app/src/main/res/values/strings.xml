@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">FreshCart</string>
+    <string name="auth_hero_cd">Illustration of a woven market basket filled with fresh groceries</string>
+    <string name="auth_headline">Shop smarter, aisle by aisle.</string>
+    <string name="auth_subheadline">Plan grocery runs, track estimated totals, and keep every list synced in the cloud.</string>
+    <string name="auth_feature_aisles_title">Sorted by store aisle</string>
+    <string name="auth_feature_aisles_desc">Group produce, dairy, bakery, and pantry staples automatically.</string>
+    <string name="auth_feature_budget_title">Live cart &amp; budget tally</string>
+    <string name="auth_feature_budget_desc">See estimated totals as you add quantities and check off items.</string>
+    <string name="auth_feature_sync_title">Synced to your Google account</string>
+    <string name="auth_feature_sync_desc">Access your shopping lists securely across sessions.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_checking_session">Checking your session…</string>
+    <string name="auth_signing_in">Signing in…</string>
+
+    <string name="empty_lists_cd">Illustration of an empty woven shopping basket</string>
+    <string name="empty_lists_title">Your market notebook is empty</string>
+    <string name="empty_lists_subtitle">Create a custom shopping list or start with a curated weekly market template.</string>
+    <string name="action_new_list">New List</string>
+    <string name="action_starter_list">Try Sample Market List</string>
+    <string name="action_add_item">Add Item</string>
+    <string name="action_quick_staples">Staples</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_back">Back to lists</string>
+    <string name="action_share_list">Share list</string>
+    <string name="action_clear_checked">Clear checked</string>
+</resources>
